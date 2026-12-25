@@ -1,7 +1,7 @@
 {
   "keyword": null,
-  "totalItems": 70431,
-  "lastUpdate": "2026-12-25T13:24:57.230Z",
+  "totalItems": 70443,
+  "lastUpdate": "2026-12-25T19:40:23.850Z",
   "data": [
     {
       "id": 3360689775,
@@ -281676,6 +281676,54 @@
     {
       "id": 140029858605646,
       "name": "[⭐] Ninja Style Dance"
+    },
+    {
+      "id": 102984063518294,
+      "name": "Fear"
+    },
+    {
+      "id": 98914941534349,
+      "name": "★ adorable leg up doll stance profile pose"
+    },
+    {
+      "id": 135526917044716,
+      "name": "Duo gummy bear matching dance emote (left)"
+    },
+    {
+      "id": 138028933714874,
+      "name": "Duo gummy bear matching dance emote (right)"
+    },
+    {
+      "id": 114416731074178,
+      "name": "Body Marble Run"
+    },
+    {
+      "id": 113942571659214,
+      "name": "[LIMITED] Black Hole"
+    },
+    {
+      "id": 106231620681067,
+      "name": "[LIMITED] Head Pinball"
+    },
+    {
+      "id": 117202352683024,
+      "name": "What You Want Dance"
+    },
+    {
+      "id": 133311555531162,
+      "name": "Midas Dance"
+    },
+    {
+      "id": 116707050651257,
+      "name": "Float Around"
+    },
+    {
+      "id": 133631805892104,
+      "name": "I Can Feel You Fade Away (Haskell)"
+    },
+    {
+      "id": 139181270614211,
+      "name": "Kawaii Doll Bounce Tsundere (I Didnt Go To School)"
     }
   ]
 }
